@@ -17,7 +17,7 @@ export function Fleet() {
         <SectionHeader
           eyebrow="03 · Fleet"
           title="Built for fleets that don't stop."
-          sub="A logistics-grade wash partner for Alberta's busiest commercial fleets."
+          sub="A logistics-grade wash partner for Ottawa's busiest commercial fleets."
         />
 
         <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-12">
